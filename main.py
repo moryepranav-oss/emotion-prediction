@@ -24,10 +24,10 @@ D. Emotion Labels
 E. Emotion emojis
 """
 #A. Model Path (BiGRU)
-model_path = "Artifacts/BiGRU_Model_small.keras"
+model_path = "Artifact/BiGRU_Model_small.keras"
 
 #B. Tokenizer Path
-tokenizer_path = "Artifacts/tokenizer.pkl"
+tokenizer_path = "Artifact/tokenizer.pkl"
 
 #C. Max Sequence Length
 max_sequence_length = 50
